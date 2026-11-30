@@ -1,15 +1,4 @@
-#!/usr/bin/env bash
-set -euo pipefail
-
-# Installs the latest Node Exporter release as a systemd service.
-if [[ "${EUID}" -ne 0 ]]; then
-  echo "Run with sudo: sudo $0"
-  exit 1
-fi
-
 apt-get update
-apt-get install -y curl jq tar
-
 ARCH="$(dpkg --print-architecture)"
 case "$ARCH" in
   amd64) GOARCH="amd64" ;;
