@@ -1,1 +1,19 @@
-
+{
+  "metrics": {
+    "namespace": "CWAgent",
+    "metrics_collected": {
+      "mem": {
+        "measurement": [
+          "mem_used_percent"
+        ],
+        "metrics_collection_interval": 80
+      },
+      "disk": {
+        "measurement": [
+          "used_percent"
+        ],
+        "resources": ["/"]
+      }
+    }
+  }
+}
