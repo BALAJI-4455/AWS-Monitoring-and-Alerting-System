@@ -1,12 +1,3 @@
-#!/usr/bin/env bash
-set -euo pipefail
-
-# Installs Prometheus and configures it to scrape Node Exporter on this host.
-if [[ "${EUID}" -ne 0 ]]; then
-  echo "Run with sudo: sudo $0"
-  exit 1
-fi
-
 apt-get update
 apt-get install -y curl jq tar
 
@@ -78,6 +69,6 @@ WantedBy=multi-user.target
 SERVICE
 
 systemctl daemon-reload
-systemctl enable --now prometheus
-systemctl --no-pager --full status prometheus
+systemctl enable prometheus
+systemctl  status prometheus
 echo "Prometheus installed. Open http://EC2-PUBLIC-IP:9090"
