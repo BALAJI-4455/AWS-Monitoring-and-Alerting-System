@@ -10,9 +10,9 @@ echo "deb [signed-by=/etc/apt/keyrings/grafana.gpg] https://apt.grafana.com stab
 
 apt-get update
 apt-get install -y grafana
-systemctl daemon-reload
-systemctl enable --now grafana-server
-systemctl --no-pager --full status grafana-server
+systemctl start grafana-server
+systemctl enable grafana-server
+systemctl status grafana-server
 
 echo "Grafana installed. Open http://EC2-PUBLIC-IP:3000"
 echo "Default first-login credentials are usually admin / admin; change the password immediately."
