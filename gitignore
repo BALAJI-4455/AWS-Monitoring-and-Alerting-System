@@ -1,0 +1,12 @@
+AWS-Monitoring-Alerting-System/
+│
+├── README.md
+├── config/
+│   └── prometheus.yml
+├── scripts/
+│   ├── install_node_exporter.sh
+│   ├── install_prometheus.sh
+│   ├── install_grafana.sh
+│   ├── start_services.sh
+│   └── setup_cloudwatch_alarm.sh
+└── screenshots/
