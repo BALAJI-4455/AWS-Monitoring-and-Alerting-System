@@ -1,14 +1,12 @@
 #!/bin/bash
 set -euo pipefail
 
-# AWS EC2 and CloudWatch configuration
 INSTANCE_ID="i-0905c6e624ad46ce8"
 REGION="ap-southeast-2"
 EMAIL="abalaji721@gmail.com"
 SNS_TOPIC_ARN="arn:aws:sns:ap-southeast-2:244669245261:EC2-CPU-Alerts"
 ALARM_NAME="stop-ec2"
 
-# CPU alarm threshold
 CPU_THRESHOLD=80
 PERIOD=300
 EVALUATION_PERIODS=1
